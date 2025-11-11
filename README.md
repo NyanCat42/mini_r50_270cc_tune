@@ -27,6 +27,13 @@ This repository contains the engine tune files (original and a tune I bought) fo
 ## Modification Details
 The 270cc injectors are almost a direct swap - a spacer is needed to fasten the fuel rail to the engine block, as the injectors are slightly longer.
 
+### Injectors
+- **Type**: Bosch EV6 injectors
+- **Part Number**: 0280155865
+- **Flow Rate**: 270cc/min
+
+More information about these injectors can be found in this forum post: [Larger Injectors for the R50 Now Available](https://www.minitorque.com/threads/larger-injectors-for-the-r50-now-available.17050/)
+
 ## Reference
 The modification was inspired by this forum post: [Mini Cooper R50 115 HP Tuning](https://www.ecuedit.com/mini-cooper-r50-115-hp-t451/page10#p25063).
 
